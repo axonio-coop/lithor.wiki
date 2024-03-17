@@ -1,4 +1,4 @@
-Assuming you’ve installed Node.js, run the following command:
+Assuming you’ve installed [Node.js](https://nodejs.org/), run the following command:
 ```
 $ npx lithor init
 ```
@@ -6,7 +6,7 @@ This command will ask a few questions in order to initialize your lithor project
 
 `Create new directory? (y, n)`
 
-- Type `y` to create a new directory for the project. The name of the directory will be queried after this and it’ll be located inside the current directory.
+- Type `y` to create a new directory for the project. The name of the directory will be queried after this and it'll be located inside the current directory.
 - Type `n` to use the current directory for the project.
 
 `Script: (js, ts)`
