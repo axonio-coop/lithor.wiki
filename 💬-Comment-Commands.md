@@ -57,7 +57,7 @@ Start by creating a JavaScript or TypeScript file in the commands directory with
 
 If you’re using JavaScript, paste this code:
 
-```jsx
+```js
 module.exports = function(args, ctx){
     // code
 }
@@ -65,7 +65,7 @@ module.exports = function(args, ctx){
 
 If you’re using TypeScript, paste this code:
 
-```tsx
+```ts
 import { Context } from 'lithor';
 
 export default async function(args: string, ctx: Context){
