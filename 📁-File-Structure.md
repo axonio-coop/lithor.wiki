@@ -29,7 +29,7 @@ A place to store static files. Useful if you’re trying to include images, vide
 
 ### 📁 `pages`
 
-Every page of your website lives here. Here you can use comment commands. The relative path to the page dictates the URL path to access it. Here are some examples:
+Every page of your website lives here. Here you can use [comment commands](%F0%9F%92%AC-Comment-Commands). The relative path to the page dictates the URL path to access it. Here are some examples:
 
 | Page Path                    | URL Path       |
 |------------------------------|----------------|
@@ -63,4 +63,4 @@ Root for all pages. Every page will be based on this file.
 
 ## 📄 `lithor.json`
 
-The lithor configuration file. Learn more on Configuration.
+The lithor configuration file. Learn more on [Configuration](%E2%9A%99%EF%B8%8F-Configuration).
