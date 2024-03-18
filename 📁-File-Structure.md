@@ -13,9 +13,7 @@ After building, your static website's files will be saved here.
 
 ## 📁 `commands`
 
-Script files for comment commands are stored here. These files can either be JavaScript or TypeScript.
-The name of the file will dictate how the comment command is called. 
-When using TypeScript files, building will generate files ending in `.lithor.js`. This is just the TypeScript files compiled into JavaScript in order to run them.
+Script files for comment commands are stored here. These files can either be JavaScript or TypeScript. The name of the file will dictate how the comment command is called.
 
 ***
 
