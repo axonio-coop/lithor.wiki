@@ -37,7 +37,7 @@ Every page of your website lives here. Here you can use [comment commands](%F0%9
 
 ### 📁 `templates`
 
-Templates used by the default template comment command are stored here.
+Templates used by the extends and includes comment command are stored here.
 
 ### 📁 `js`, `ts`, `css`, `scss`
 
@@ -52,10 +52,6 @@ Script and style files are stored in their respective directory. You may referen
 
 > [!WARNING]
 > CSS filenames may conflict with Sass filenames. Same with JavaScript with TypeScript files. **Example:** `style.css` will conflict with `style.scss`.
-
-### 📄 `main.html`
-
-Root for all pages. Every page will be based on this file.
 
 ***
 

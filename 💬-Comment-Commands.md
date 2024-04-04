@@ -33,23 +33,51 @@ Input the name of a file in the templates directory to replace the command with 
 
 Run JavaScript inline. This code will be ran by Node.js during the build.
 
-## System commands
-
 ### `TITLE`
 
 ```html
-<!-- #TITLE: [title] -->
+<!-- #TITLE --->
 ```
 
-Assign a title to the page. On the main file, write this command with no arguments to indicate where should the title be placed.
-
-### `CONTENT`
+Places the page title indicated by the data object with the project name. Example of how should the `EXTENDS` comment command look like for this command:
 
 ```html
-<!-- #CONTENT -->
+<!-- #EXTENDS: main { title: 'Page Title' } >
 ```
 
-Only available on the main file. Indicates where should the page code should be placed.
+## System commands
+
+### `EXTENDS`
+
+```html
+<!-- #EXTENDS: [template] [data] -->
+```
+
+Wrap the page in a template with the help of the `SECTION` and the `YIELD` comment commands. The data is an optional JavaScript object that can be used by comment commands like `TITLE`. It's good practice 
+
+### `SECTION`
+
+```html
+<!-- #SECTION: [name] -->
+```
+
+The HTML code between this comment and the next section or the end of the file will be considered as the named section to be used on the parent template called by the `EXTENDS` comment command.
+
+### `YIELD`
+
+```html
+<!-- #YIELD: [section] -->
+```
+
+If you don't use any arguments, it replaced by the HTML of the whole child page, otherwise, it replaced by the HTML of the indicated section.
+
+### `INCLUDE`
+
+```html
+<!-- #INCLUDE: [template] [data] -->
+```
+
+This will be replaced by the HTML of the indicated section. Optionally, you can carry data with it, similarly to `EXTENDS`.
 
 ## Developing commands
 
@@ -78,6 +106,6 @@ The function receives two parameters:
 - `args`: The argument string written in the comment command.
 - `ctx`: An object that includes:
     - `config`: The current lithor configuration.
-    - `render`: A function turns HTML with comment commands into rendered HTML.
+    - `data`: The object used on the `EXTENDS` or the `INCLUDE` comment command.
 
 Commands are run server side during the build meaning you can use everything that Node.js offers.

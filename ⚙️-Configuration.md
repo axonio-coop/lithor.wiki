@@ -10,22 +10,21 @@ Project name. This name may appear on the pages’ title.
 
 ## `commands`
 
-### `title`
+### `extends`
 
-#### `name`
+Define how should the extends command be called. Only accepts A to Z 0 to 9 and _ characters.
 
-Define how should the title command be called. Only accepts A to Z 0 to 9 and _ characters.
+### `section`
 
-#### `template`
+Define how should the section command be called. Only accepts A to Z 0 to 9 and _ characters.
 
-Define how the title displays. You can use these variables:
+### `yield`
 
-- `$title$`: Page title
-- `$name$`: Project name
+Define how should the yield command be called. Only accepts A to Z 0 to 9 and _ characters.
 
-### `content`
+### `include`
 
-Define how should the content command be called. Only accepts A to Z 0 to 9 and _ characters.
+Define how should the include command be called. Only accepts A to Z 0 to 9 and _ characters.
 
 ***
 
@@ -62,12 +61,6 @@ Define where the pages directory is located. You can use this variable:
 ### `templates`
 
 Define where the templates directory is located. You can use this variable:
-
-- `$src$` - Source directory path
-
-### `main`
-
-Define where the main template is located. You can use this variable:
 
 - `$src$` - Source directory path
 
